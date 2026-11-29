@@ -1,4 +1,4 @@
-# Pipoo Clearity AI ✨
+ # Pipoo Clearity AI ✨
 
 A career clarity and focus platform I'm building to help turn goals into clearer next steps. 
 
